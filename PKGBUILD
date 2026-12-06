@@ -16,4 +16,6 @@ sha256sums_aarch64=('CF5AB284F37BBD1D0A1DCCADCD95E88E5CC83F1E244813242AEBA61E01E
 
 package() {
   tar -xf data.tar.gz -C "${pkgdir}"
+  install -Dm644 "$srcdir/LICENSE" \
+    "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
